@@ -1,0 +1,19 @@
+.about-us-container {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.about-us-container h2 {
+  margin-bottom: 1rem;
+  color: #2e7d32;
+}
+
+.about-us-container p {
+  line-height: 1.9;
+  color: #444;
+  font-size: 1.05rem;
+}
